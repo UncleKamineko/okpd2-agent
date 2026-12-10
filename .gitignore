@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+/.cache/
+/logs/
+*.log
+/.claude/
+/.codex/
+/.env
+/.env.*
+**/.streamlit/secrets.toml
+/data/synonyms.csv
+/data/synonyms.tmp

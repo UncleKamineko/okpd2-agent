@@ -1,0 +1,4 @@
+anthropic
+pymorphy3
+streamlit
+pytest

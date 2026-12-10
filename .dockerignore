@@ -1,0 +1,12 @@
+**
+!app.py
+!requirements.txt
+!settings.toml
+!okpd2_agent/
+!okpd2_agent/**
+okpd2_agent/**/__pycache__/
+okpd2_agent/**/*.py[cod]
+!data/
+!data/okpd2.csv
+!data/okpd2_tnved.csv
+!data/okpd2_tnved_pairs.csv
