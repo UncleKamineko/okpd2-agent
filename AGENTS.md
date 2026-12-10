@@ -48,4 +48,3 @@ streamlit run app.py
 ## Окружение
 
 - Windows, PowerShell 5.1 (нет `&&`, `&` в конце команды не запускает фон).
-- Диск C бывает почти заполнен: ставь пакеты с `pip install --no-cache-dir`.
